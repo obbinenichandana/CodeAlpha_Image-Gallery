@@ -1,0 +1,29 @@
+{
+  "name": "advanced-image-gallery",
+  "version": "1.0.0",
+  "description": "A feature-rich, responsive image gallery web application with modern UI, image editing, and smart filtering",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html"
+  },
+  "keywords": [
+    "image-gallery",
+    "web-app",
+    "html5",
+    "css3",
+    "javascript",
+    "responsive",
+    "lightbox",
+    "image-viewer"
+  ],
+  "author": "Chandana Obbineni",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/image-gallery.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/image-gallery/issues"
+  },
+  "homepage": "https://github.com/yourusername/image-gallery#readme"
+}
